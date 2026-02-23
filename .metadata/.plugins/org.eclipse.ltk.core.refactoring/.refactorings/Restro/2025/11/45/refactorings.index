@@ -1,0 +1,17 @@
+1762053907896	Delete element
+1762053967425	Delete element
+1762054910404	Extract local variable 'parameter'
+1762055576901	Extract local variable 'contactserviceImpl'
+1762056269125	Delete element
+1762058374447	Extract local variable 'contactValidationImp'
+1762059231689	Extract local variable 'result'
+1762101503600	Extract local variable 'session'
+1762190097689	Extract local variable 'contactService2'
+1762190297598	Extract local variable 'datatime'
+1762190540551	Delete element
+1762190564680	Delete element
+1762191989266	Extract local variable 'connection'
+1762192154380	Extract local variable 'statement'
+1762192381033	Extract local variable 'executeUpdate'
+1762192580617	Extract local variable 'contactdaoImp'
+1762192634821	Extract local variable 'saveContact'

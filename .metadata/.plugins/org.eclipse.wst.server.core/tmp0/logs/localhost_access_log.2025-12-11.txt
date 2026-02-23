@@ -1,0 +1,11 @@
+127.0.0.1 - - [11/Dec/2025:00:36:10 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:36:11 +0530] "GET /Restro/img/favicon.ico HTTP/1.1" 404 782
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:36:26 +0530] "GET /Restro/adminlogin.jsp HTTP/1.1" 200 2040
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:36:26 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:36:36 +0530] "POST /Restro/adminloginservlet1 HTTP/1.1" 500 1295
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:00 +0530] "POST /Restro/adminloginservlet1 HTTP/1.1" 500 1295
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:03 +0530] "POST /Restro/adminloginservlet1 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:03 +0530] "GET /Restro/adminlogin.jsp HTTP/1.1" 200 2075
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:19 +0530] "POST /Restro/adminloginservlet1 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:19 +0530] "GET /Restro/adminlogin.jsp HTTP/1.1" 200 2075
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:00:37:52 +0530] "POST /Restro/adminloginservlet1 HTTP/1.1" 200 -

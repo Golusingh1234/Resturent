@@ -1,0 +1,28 @@
+1765215044308	Extract local variable 'session'
+1765215370771	Extract local variable 'contactserviceImpl'
+1765218547034	Extract local variable 'requestDispatcher'
+1765304624125	Delete element
+1765304823300	Delete element
+1765304878434	Delete element
+1765305289895	Delete element
+1765305345146	Delete element
+1765305417506	Delete element
+1765306452738	Delete element
+1765391194314	Extract local variable 'parameter'
+1765391355757	Rename type 'adminloginservlet1'
+1765391542505	Delete element
+1765391593401	Delete element
+1765391749313	Extract local variable 'adminloginServiceimp'
+1765391810907	Extract local variable 'adminloginService1'
+1765392073535	Delete element
+1765392274394	Extract local variable 'adminloginValidationimp'
+1765393245059	Extract local variable 'session'
+1765475564760	Delete element
+1765476408068	Delete element
+1765477840120	Extract local variable 'executeQuery'
+1765478021636	Extract local variable 'adminloginDaoImp'
+1765479646451	Extract local variable 'requestDispatcher'
+1765651111765	Extract local variable 'arrayList'
+1765651216145	Extract local variable 'statement'
+1765651281049	Extract local variable 'executeQuery'
+1765652340918	Extract local variable 'contact'

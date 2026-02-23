@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.res.controller.contactServlet1&apos; to &apos;ContactServlet&apos;&#x0D;&#x0A;- Original project: &apos;Restro&apos;&#x0D;&#x0A;- Original element: &apos;com.res.controller.contactServlet1&apos;&#x0D;&#x0A;- Renamed element: &apos;com.res.controller.ContactServlet&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;contactServlet1&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;com.res.controller{contactServlet1.java[contactServlet1" matchStrategy="1" name="ContactServlet" qualified="false" references="true" similarDeclarations="false" stamp="1764238370180" textual="false" version="1.0"/>
+</session>

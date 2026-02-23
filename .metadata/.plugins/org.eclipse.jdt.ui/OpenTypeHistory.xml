@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.service{adminloginService.java[adminloginService" modifiers="513" timestamp="1765475706104"/>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.validation{AdminloginValidation.java[AdminloginValidation" modifiers="513" timestamp="1765392231207"/>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.dao{adminloginDao.java[adminloginDao" modifiers="513" timestamp="1765476536985"/>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.service{ServiceModuleService.java[ServiceModuleService" modifiers="513" timestamp="1767271662258"/>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.validation{ServiceModuleValidation.java[ServiceModuleValidation" modifiers="513" timestamp="1766251813374"/>
+    <typeInfo handle="=Restro/D:\/down\/apache-tomcat-9.0.108-windows-x64\/apache-tomcat-9.0.100\/lib\/catalina.jar=/javadoc_location=/https:\/\/tomcat.apache.org\/tomcat-9.0-doc\/api\/=/=/owner.project.facets=/jst.web=/&lt;org.apache.catalina(Service.class[Service" modifiers="1537" timestamp="1762047708049"/>
+    <typeInfo handle="=Restro/src\/main\/java&lt;com.res.dao{ServiceDao.java[ServiceDao" modifiers="513" timestamp="1767271949817"/>
+</typeInfoHistroy>

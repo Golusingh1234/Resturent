@@ -1,0 +1,3 @@
+1767271518140	Extract local variable 'parameter'
+1767272184042	Extract local variable 'serviceDaoImp'
+1767276167211	Extract local variable 'serviceModuleServiceImp'
